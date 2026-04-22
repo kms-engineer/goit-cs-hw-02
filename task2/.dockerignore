@@ -1,0 +1,4 @@
+app/.git
+app/__pycache__
+app/sql_app.sqlite3
+.DS_Store
